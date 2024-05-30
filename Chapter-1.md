@@ -97,8 +97,8 @@ greet("Bob");     // Output: Hello, B!
 
 You might use this function in various scenarios where you need to find the location of a specific character within a string. Here are some examples:
 
-Validating User Input: You can use it to check if a user input includes a required character (e.g., ensuring a password contains an uppercase letter).
-Extracting Substrings: You can find the starting index of a particular substring within a larger string and then use slicing to extract that substring.
-Highlighting Text: In a text editor or chat application, you can find the index of a search term to highlight its occurrences within the text.
+* **Validating User Input**: You can use it to check if a user input includes a required character (e.g., ensuring a password contains an uppercase letter).
+* **Extracting Substrings:** You can find the starting index of a particular substring within a larger string and then use slicing to extract that substring.
+* **Highlighting Text:** In a text editor or chat application, you can find the index of a search term to highlight its occurrences within the text.
 
 ![opera_IF5bIJYLqn](https://github.com/smolgeorgie/js-fundamentals/assets/144005439/b95ebbe8-36e7-456b-9e2a-7232c35326f2)
