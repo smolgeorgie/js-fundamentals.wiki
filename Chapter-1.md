@@ -73,7 +73,7 @@ The script converts text to lowercase using the `toLowerCase()` method and uppca
 
 ![opera_5WHYLbJN84](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/5911131b-83cb-402c-980b-0579bf5f499e)
 
-## Character access
+## Character access 
 
 The code code defines a function named getFirstCharacter that grabs the very first letter from any given name (passed as text) and returns it. It uses square brackets [] with a zero [0] to pinpoint the first character's position within the string. 
 
@@ -92,6 +92,8 @@ greet("Bob");     // Output: Hello, B!
 ```
  
 ![opera_kZPxt6QmO5](https://github.com/smolgeorgie/js-fundamentals/assets/144005439/015b361f-9a7a-44b1-8fca-7b133155d100)
+
+### Last character access
 
 You might use this function in various scenarios where you need to find the location of a specific character within a string. Here are some examples:
 
