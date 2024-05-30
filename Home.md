@@ -1,1 +1,1 @@
-Welcome to the js-fundamentals wiki!
+This repository is a record of my progress through the Learn JavaScript course offered by [Learn JavaScript Online](https://learnjavascript.online/).
